@@ -45,10 +45,11 @@ I'm **Santhosh S** — a B.Tech CSE-IT student at **REVA University, Bengaluru**
 | **UI Path Studio** | BNMIT | Automation / RPA |
 | **Ambition** | BIT | Full Stack |
 | **Yuvathon** | VIT Chennai | Innovation / AI |
+| **DSU-3.0** | DSU Bangalore |  WEB3 |
 
 </div>
 
-> 4 wins. Multiple national-level finals. Still hungry.
+> 5 wins. Multiple national-level finals. Still hungry.
 
 ---
 
